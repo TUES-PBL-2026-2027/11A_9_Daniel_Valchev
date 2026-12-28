@@ -1,14 +1,15 @@
-
 package yenpot.model;
+
+import java.math.BigDecimal;
 
 public class GoalMember {
 
     private long goalId;
     private long memberId;
-    private double weight;
+    private BigDecimal weight;
 
-    public GoalMember(long goalId, long memberId, double weight) {
-        if (weight <= 0) {
+    public GoalMember(long goalId, long memberId, BigDecimal weight) {
+        if (weight == null || weight.compareTo(BigDecimal.ZERO) <= 0) {
             throw new IllegalArgumentException(
                     "Weight must be greater than zero"
             );
@@ -27,7 +28,7 @@ public class GoalMember {
         return memberId;
     }
 
-    public double getWeight() {
+    public BigDecimal getWeight() {
         return weight;
     }
 }

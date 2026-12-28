@@ -4,8 +4,6 @@ package yenpot.data;
 import yenpot.model.Goal;
 
 import org.springframework.jdbc.core.JdbcTemplate;
-
-import java.sql.Timestamp;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
